@@ -1,0 +1,1 @@
+[link to documentation](https://github.com/crazythutur/Laser2D/tree/master/doc/html/pages.html)
